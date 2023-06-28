@@ -81,22 +81,17 @@ https://miku2333333.github.io/
 64. 软工2101-2021011136-付青昀 https://github.com/FUqingyun/FUqingyun.github.io
 65. 软工2102王润泽 https://github.com/WxrSuperddd/WxrSuperddd.github.io
 66. 2021011198-程思琪-https://github.com/BeenleCheng/BeenleCheng.github.io
-67. 软工2103-2021011193-杜进
-https://github.com/dddjj/dddjj.github.io
+67. 软工2103-2021011193-杜进 https://github.com/dddjj/dddjj.github.io
 68. 软工2102 2021011176 谢松秤 https://songcheng-xie.github.io/
 69. 计科2104吕鸿图2021011114 https://xtdyplayer.github.io/
-70. 计科2103潘祥 2021011096
-https://panxianghuangjing.github.io/
-71. 软工2102-戴家兴-2021011165 
-https://asunayumeko.github.io/
-72. 大数据2101-2021011265-王帅 
-https://wangshuai-lu.github.io/
+70. 计科2103潘祥 2021011096 https://panxianghuangjing.github.io/
+71. 软工2102-戴家兴-2021011165  https://asunayumeko.github.io/
+72. 大数据2101-2021011265-王帅 https://wangshuai-lu.github.io/
 73. 软工2103-2021011181-倪芊睿 https://fengqixia.github.io/
 74. 软工2103 2021011189 张航 http://QAQDaisy.github.io/
 75. 软工2103-2021011196-刘瑞翔 https://lrx-joker.github.io/
 76. 网工2102-2021011254-职辰阳https://xlnzcy.GitHub.io/
-77. 计科2102-2021011060-高翔宇
-https://gaoxiangyu666.github.io/
+77. 计科2102-2021011060-高翔宇 https://gaoxiangyu666.github.io/
 78. 网工2102-2021011234-刘翔宇 https://github.com/Davidlxy/Davidlxy.github.io/
 79. 计科2104-2021011128-后素蓉 https://github.com/housurong/housurong.github.io/
 80. 计科2102-2021011059-丁书润 计科2102-2021011059-丁书润https：//dingshurun.github.io/
@@ -108,38 +103,28 @@ https://gaoxiangyu666.github.io/
 86. 计划2192-2021011071-雷少华https://leishaohua.github.io/
 87. 软工2103陈科瑞 https://EricLink1.github.io/
 88. 软工2103-2021011195-李晓东 https://github.com/kleinPerman/KleinPerman.github.io
-89. 软工2101-201011144-梁馨心 
-https://github.com/D-milk/D-milk.github.io
+89. 软工2101-201011144-梁馨心  https://github.com/D-milk/D-milk.github.io
 90. 计科2101-2020011288-吴彤 https://nekokary1.github.io/
-91. 软工2102-2021011162-孙鉴心 
-https://Nononosun.github.io
+91. 软工2102-2021011162-孙鉴心  https://Nononosun.github.io
 92. -2021011183-唐健翔 https://kongxinyangyu.github.io/
 93. 计科2102 2021011071 雷少华http://leishaohua8.github.io
-94. 软工2101-2021011146-翁化宝 
-https://wenghuabao.github.io/
-95. 软工2102-2021011164-王帅君 
-https://Ensoleile0620.github.io/
+94. 软工2101-2021011146-翁化宝 https://wenghuabao.github.io/
+95. 软工2102-2021011164-王帅君 https://Ensoleile0620.github.io/
 96. 大数据2102 2021011300 赵鑫 https://andyzhao333.github.io/
 97. 软工2103-2021011197-孟令一  https://mmllyy.github.io/
-98. 计科2101-2021011049-杨思豪 
-https://zhszxz.github.io/
+98. 计科2101-2021011049-杨思豪 https://zhszxz.github.io/
 99. 计科2101-2021011029-窦方艺 https://doufangyi.github.io/
 100. 软工2103郭毓昕 https://yuxinmusic.github.io/
 101. 网工2101-2021011208-徐骁 https：//rafja.github.io/
 102. 软工2101-2021011142-王旭东 https://XvDON.github.io
-103. 网工2101  2021011229 乔香 https://
-yitai427.github.io
+103. 网工2101  2021011229 乔香 https://yitai427.github.io
 104. 软工2101-2021011139-孙焱菁 https://ccisc.github.io
 105. 网工2101 王肄文 2021011221  https://proarn.github.io
-106. 软工2103 苏拜提江 2021011204
-https://pizazz.github.io
-107. 大数据2101张宇鑫 2021011255
-https://zzzzzz1212.github.ii
-108. 软工2102 李凯 2021011179
-http://AbEcho.github.io
+106. 软工2103 苏拜提江 2021011204 https://pizazz.github.io
+107. 大数据2101张宇鑫 2021011255 https://zzzzzz1212.github.ii
+108. 软工2102 李凯 2021011179 http://AbEcho.github.io
 109. 网工2102李智秋 2021011240 http://Carol024.github.io
 110. 软工2102-2021011158-刘韧 http://Lawrencium57.github.io
-111. 大数据2101  2021011271  闫庆龙 
-https://gumengyipan.github.io
+111. 大数据2101  2021011271  闫庆龙  https://gumengyipan.github.io
 112. 计科2103 2021011080 马瑞亮 https://cix2Ma.github.io
 113. 网工2101 2021011207 龚硕 https://github.com/jinhgjk7896/jinhgjk7896.github.io
