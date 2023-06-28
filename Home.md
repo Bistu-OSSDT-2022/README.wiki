@@ -6,10 +6,10 @@ Welcome to the readme wiki!
 完成课程实践的同学请接龙贴出自己的Blog地址
 例 学号-姓名-Blog地址
 
-1. 2021011048-田少杰-testbya.github.io
-2. 2021011150-黎江晓-iamsanjiang.github.io
+1. 2021011048-田少杰-https://testbya.github.io
+2. 2021011150-黎江晓-https://iamsanjiang.github.io
 3. 2021011133-崔同鑫-https://kennysssssssss.github.io/
-4. 2021011264-秦昊然 -VeerMahaan.github.io
+4. 2021011264-秦昊然 -https://VeerMahaan.github.io
 5. 2021011120-张穗佳颖-https://z-xxy.github.io
 6. 大数据2101-2021011268-王鹏- https://wp2002.github.io
 7. 软工2103-2021011182-袁兆廷 https://AnImpossibleName.github.io
@@ -25,8 +25,7 @@ Welcome to the readme wiki!
 17. 软工2101吴仲飞 https://marfeea.github.io/
 18. 网工2102 2021011250 赵文嘉 https://suan1234.github.io/
 19. 2021011156 白聪 https://oBco.github.io/
-20. 2021011202马彤 
-https://matong0209.github.io/
+20. 2021011202马彤  https://matong0209.github.io/
 21. 计科2103－2021011095－乔佳鑫 https://0613whalien.github.io/
 22. 网工2102-2021011247-易明昊 https://yrlw.github.io/
 23. 计科2101-2021011028-杨越 https://qzcrane.github.io/
@@ -34,14 +33,12 @@ https://matong0209.github.io/
 25. 计科2103 2021011092 杨志鹏 https://Buleshou.github.io
 26. 软工2101-2021011149-翁菲阳 https://BistuWfy1.github.io/
 27. 网工2102 2021011230 连世博 https://lemon-orange-tea.github.io/
-28. 大数据2102-2021011287-王琦 
-https://wq13311283530.github.io/
+28. 大数据2102-2021011287-王琦  https://wq13311283530.github.io/
 29. 计科2103-2021011094-海佳磊 https://jiulisino.github.io/
 30. 大数据2102-2021011303-王茹斌 http://Wangrubin1.github.io/
 31. 计科2103-2021011102-李涵宇 https://lihanyum.github.io/
 32. 计科2103-2021011103-李光正 https://miraclelgz.github.io/
-33. 计科2104-2021011109-姜昊 
-hao9536.github.io/
+33. 计科2104-2021011109-姜昊  https://hao9536.github.io/
 34. 网工2102-2021011242-华翰硕 https://qtys520521.github.io/
 35. 计科2104-2021011110-韦玉杰 https://morikumi.github.io/
 36. 计科2101 2021011027 王禹波 https://1scrwam.github.io/
@@ -50,26 +47,20 @@ hao9536.github.io/
 39. 软工2103-2021011187-王羿 https://zhuwohaoyunYi.github.io/
 40. 软工2102 2021011159 侯东京兰 https://66clover.github.io/
 41. 计科2103-2021011084-张程  https://Polignano.github.io
-42. 软工2101-2021011140-李骅萱
-https://18611756652.github.io/
+42. 软工2101-2021011140-李骅萱 https://18611756652.github.io/
 43. 计科2103  2021011101 文鹏硕 https://healer-az.github.io/
 44. 软工2102—2021011172胡梦杰 https://github.com/hmj521/hmj521.github.io
 45. 计科2103-2021011089-何永杰https://hywaj0327.github.io/
-46. 大数据2101-2021011258-李政午 
-https://liz-1314.github.io/
+46. 大数据2101-2021011258-李政午 https://liz-1314.github.io/
 47. 软工2102-2021011166-叶孜尧 https://acardia-zto.github.io
 48. 软工2103-2021011194-刘丰瑞 https://lfr-not-yy.github.io/
 49. 大数据2102-2021011296-张智皓 https://accelerator2333.github.io/
-50. 大数据2102-2021011302-冉昕哲
-https://XxZZZZZz.github.io/
-51. 网工2101-2021011220-张子怡 
-https://HeroCLOU.github.io/
-52. 计科2104-2021011118-邓雅浩https://Dengyh666.github.io/
-53. 计科2104-2021011115-李佳恒 
-https://5abcds.github.io/
+50. 大数据2102-2021011302-冉昕哲 https://XxZZZZZz.github.io/
+51. 网工2101-2021011220-张子怡  https://HeroCLOU.github.io/
+52. 计科2104-2021011118-邓雅浩 https://Dengyh666.github.io/
+53. 计科2104-2021011115-李佳恒  https://5abcds.github.io/
 54. 网工2102 2021011253 朱源https://github.com/zhuyuanbxk/-zhuyuanbxk-.github.io
-55. 计科2103-2021011099-邹颖豪
-https://miku2333333.github.io/
+55. 计科2103-2021011099-邹颖豪 https://miku2333333.github.io/
 56. 计科2104-2021011116-王永斌 https://github.com/Wangyb122569/Wangyb122569.github.io
 57. 计科2103-2021011086-刘一鸣 https://1832618503.github.io/
 58. 计科2104-2021011108-张轶童https://github.com/2021011108/2021011108.github.io.git
@@ -94,10 +85,10 @@ https://miku2333333.github.io/
 77. 计科2102-2021011060-高翔宇 https://gaoxiangyu666.github.io/
 78. 网工2102-2021011234-刘翔宇 https://github.com/Davidlxy/Davidlxy.github.io/
 79. 计科2104-2021011128-后素蓉 https://github.com/housurong/housurong.github.io/
-80. 计科2102-2021011059-丁书润 计科2102-2021011059-丁书润https：//dingshurun.github.io/
+80. 计科2102-2021011059-丁书润 https：//dingshurun.github.io/
 81. 软工2101－2021011147_刘永顺 https://github.com/Liuyongshun1/Liuyongshun1.github.io
 82. 软工2101贾泽鑫2021011132 https://lierhouzi.github.io/
-83. 软工2101-2021011148-杜军 D-jun-H.github.io
+83. 软工2101-2021011148-杜军 https://D-jun-H.github.io
 84. 计科2103-2021011100-陈国铨 https://changhuaishui.github.io/
 85. 软工2103-2021011190-杨驰 https://yangchinb1.github.io/
 86. 计划2192-2021011071-雷少华https://leishaohua.github.io/
